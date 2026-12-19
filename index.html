@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Block Blast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="hud">
+      <div class="stat-box best-box">
+        <span class="stat-label">KỶ LỤC</span>
+        <span class="stat-value" id="best-score">0</span>
+      </div>
+      <div class="stat-box score-box">
+        <span class="stat-label">ĐIỂM</span>
+        <span class="stat-value" id="score">0</span>
+      </div>
+      <div class="controls">
+        <button class="icon-btn" id="sound-btn" title="Bật/Tắt âm thanh (M)" aria-label="Âm thanh">🔊</button>
+        <button class="icon-btn" id="restart-btn" title="Chơi lại (R)" aria-label="Chơi lại">↻</button>
+      </div>
+    </header>
+    <div class="combo-bar" id="combo-bar">
+      <span id="combo-text"></span>
+    </div>
+    <main class="board-wrap">
+      <div class="board" id="board"></div>
+      <canvas id="fx-canvas"></canvas>
+      <div class="floating-layer" id="floating-layer"></div>
+    </main>
+    <section class="tray" id="tray"></section>
+  </div>
+  <div class="drag-layer" id="drag-layer"></div>
+  <div class="overlay hidden" id="gameover-overlay">
+    <div class="modal">
+      <div class="modal-badge hidden" id="new-record-badge">KỶ LỤC MỚI!</div>
+      <h2 class="modal-title">HẾT NƯỚC ĐI</h2>
+      <div class="modal-scores">
+        <div class="modal-stat">
+          <span>Điểm đạt được</span>
+          <strong id="final-score">0</strong>
+        </div>
+        <div class="modal-stat">
+          <span>Kỷ lục</span>
+          <strong id="final-best">0</strong>
+        </div>
+      </div>
+      <button class="primary-btn" id="play-again-btn">Chơi lại</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
